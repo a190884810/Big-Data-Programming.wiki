@@ -8,9 +8,17 @@
 * Bonus: List all the movies with its genre where the movie genre is Action or Drama and the average movie rating is in between 4.4 -4.9 and only the male users rate the movie.
 * Result
 
-
-![](https://raw.githubusercontent.com/a190884810/Big-Data-Programming/master/ICP3/Document/empty.txt/5.png)
-
+![](https://github.com/a190884810/Big-Data-Programming/blob/master/ICP%204/Documentation/1.2.png?raw=true)
+![](https://github.com/a190884810/Big-Data-Programming/blob/master/ICP%204/Documentation/1.3.png?raw=true)
+![](https://github.com/a190884810/Big-Data-Programming/blob/master/ICP%204/Documentation/1.3.png?raw=true)
+![](https://github.com/a190884810/Big-Data-Programming/blob/master/ICP%204/Documentation/1.3.png?raw=true)
+![](https://github.com/a190884810/Big-Data-Programming/blob/master/ICP%204/Documentation/1.3.png?raw=true)
+![](https://github.com/a190884810/Big-Data-Programming/blob/master/ICP%204/Documentation/1.3.png?raw=true)
+![](https://github.com/a190884810/Big-Data-Programming/blob/master/ICP%204/Documentation/1.3.png?raw=true)
+![](https://github.com/a190884810/Big-Data-Programming/blob/master/ICP%204/Documentation/1.3.png?raw=true)
+![](https://github.com/a190884810/Big-Data-Programming/blob/master/ICP%204/Documentation/1.3.png?raw=true)
+![](https://github.com/a190884810/Big-Data-Programming/blob/master/ICP%204/Documentation/1.3.png?raw=true)
+![](https://github.com/a190884810/Big-Data-Programming/blob/master/ICP%204/Documentation/1.3.png?raw=true)
 ## The Mapping stage for the program
 * This code snippet contains a mapping program. This program will scan the input data, and generate a pair with such a format <<i,k><M/N,j,val>>, which can match the oncoming computation pair together.
 ![](https://raw.githubusercontent.com/a190884810/Big-Data-Programming/master/ICP3/Document/empty.txt/1.png)
