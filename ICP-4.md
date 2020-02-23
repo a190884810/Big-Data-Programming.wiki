@@ -8,7 +8,7 @@
 * Bonus: List all the movies with its genre where the movie genre is Action or Drama and the average movie rating is in between 4.4 -4.9 and only the male users rate the movie.
 * Result
 
-![](https://raw.githubusercontent.com/a190884810/Big-Data-Programming/master/ICP4/Document/empty.txt/4.png)
+
 ![](https://raw.githubusercontent.com/a190884810/Big-Data-Programming/master/ICP3/Document/empty.txt/5.png)
 
 ## The Mapping stage for the program
@@ -23,4 +23,4 @@
 * Output all value of the multiplication by using nearly same format as the input data.
 ![](https://raw.githubusercontent.com/a190884810/Big-Data-Programming/master/ICP3/Document/empty.txt/6.png)
 
-
+https://www.youtube.com/watch?v=WrJj1UDpGDE
