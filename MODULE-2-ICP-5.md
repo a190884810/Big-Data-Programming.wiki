@@ -81,3 +81,25 @@
 
 ![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/raw/master/MODULE-2/ICP-5/DOCUMENTATION/SCREENSHOTS/q11-o.JPG)
 
+## BONUS
+### 1. Vertex degree
+* To display the combination of in-degree and out-degree of each and every vertex, the following code snippet is used. The output follows.
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/raw/master/MODULE-2/ICP-5/DOCUMENTATION/SCREENSHOTS/b1-i.JPG)
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/raw/master/MODULE-2/ICP-5/DOCUMENTATION/SCREENSHOTS/b1-o.JPG)
+
+### 2.What are the most common destinations in the dataset from location to location
+* To display the most common destinations used, the following query is used that displays top three common destinations.
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/raw/master/MODULE-2/ICP-5/DOCUMENTATION/SCREENSHOTS/b2-i.JPG)
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/raw/master/MODULE-2/ICP-5/DOCUMENTATION/SCREENSHOTS/b2-o.JPG)
+
+### 3.What is the station with the highest ratio of in degrees but fewest out degrees. As in, what station acts as almost a pure trip sink. A station where trips end at but rarely start from.
+
+* To get this result, the in and out degree tables are initially joined and order by is performed twice to get vertex with a maximum out-degree and minimum in-degree value.
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/raw/master/MODULE-2/ICP-5/DOCUMENTATION/SCREENSHOTS/b3-i.JPG)
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/raw/master/MODULE-2/ICP-5/DOCUMENTATION/SCREENSHOTS/b3-o.JPG)
+
+### 4.Save graphs generated to a file.
+* The following screenshot depicts the way the graphs are stored as files on local machine.
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/raw/master/MODULE-2/ICP-5/DOCUMENTATION/SCREENSHOTS/b4-01.JPG)
+
